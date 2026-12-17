@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { burst } from './Bursts.jsx'
+import { config } from '../config'
 
 export default function Envelope({ her, onOpen }) {
   const [open, setOpen] = useState(false)
@@ -21,6 +22,20 @@ export default function Envelope({ her, onOpen }) {
   return (
     <div className={'gate' + (leaving ? ' leaving' : '')}>
       <p className="script gate-title">A little something for you…</p>
+      <div className="masks" aria-hidden="true">
+        {config.masks.map((m, i) => (
+          <span
+            key={i}
+            style={{
+              fontSize: `${1.5 + ((i * 7) % 5) * 0.3}rem`,
+              animationDelay: `${(i % 5) * 0.3}s`,
+              transform: `rotate(${((i * 37) % 31) - 15}deg)`,
+            }}
+          >
+            {m}
+          </span>
+        ))}
+      </div>
       <button className={'envelope' + (open ? ' open' : '')} onClick={go} aria-label="Open your surprise">
         <span className="env-back" />
         <span className="env-letter script">{her} 💗</span>

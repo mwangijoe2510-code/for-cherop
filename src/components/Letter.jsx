@@ -26,7 +26,7 @@ export default function Letter() {
             </p>
           ))}
           <p className="script sig" style={{ animationDelay: `${config.letter.length * 0.9}s` }}>
-            {config.signOff} {config.him} 💗
+            {config.signOff} {config.him} {config.maskTrail}
           </p>
         </article>
       )}

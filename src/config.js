@@ -5,10 +5,9 @@ export const config = {
   her: 'Cherop',
   him: 'Joe',
 
-  // The day you two started. Format: YYYY-MM-DD  (⚠️ placeholder — put your real date!)
-  startDate: '2025-02-14',
-  counterTitle: 'Every second with you',
-  counterSub: 'Counting since',
+  // 🎭🃏 Masks and jokers: shown above the envelope, and after Joe's name.
+  masks: ['🎭', '🃏', '🎭', '🃏', '🎭', '🃏', '🎭', '🃏', '🎭'],
+  maskTrail: '🎭🃏🎭🃏🎭🃏',
 
   // First screen
   heroEyebrow: 'for my love',
@@ -16,22 +15,11 @@ export const config = {
     'Hey you…',
     'Yes, you. Cherop 💗',
     'I made something small…',
-    'and every bit of it says one thing: Nakupenda Cherop.',
-  ],
-
-  // The big glowing word. Each tap shows the next line (swahili + english).
-  nakupendaEyebrow: 'the only words that matter',
-  nakupendaWord: 'Nakupenda Cherop',
-  nakupendaSub: 'Tap it. Go on 💗',
-  nakupendaNotes: [
-    'Nakupenda Cherop 💗',
-    'My heart is yours.',
-    'You are in my heart, every single day.',
-    'Nakupenda Cherop. Forever. 💜',
+    'but every bit of it is for you.',
   ],
 
   // Tap-to-flip cards. Swap these for REAL reasons only you two know.
-  reasonsTitle: 'Why Nakupenda',
+  reasonsTitle: 'Why I love you',
   reasonsSub: 'Tap each one 💜',
   reasons: [
     { emoji: '😊', front: 'Your smile', back: 'It fixes my worst day in about one second.' },
@@ -58,39 +46,41 @@ export const config = {
   letterButton: 'Open my letter 💌',
   letter: [
     'Cherop,',
-    'I am not always the best with words, so I decided to build you something instead. Every heart on this page was made by me, thinking about you.',
+    'I am not always the best with words, so I decided to build you something instead. Every little heart on this page was made by me, thinking about you.',
     'Thank you for your patience, your laugh, your softness, and for choosing me on the days I did not make it easy. You make my world warmer and my days brighter.',
-    'I do not need a special day to say it: Nakupenda Cherop. Today, tomorrow and always. 💗',
+    'I do not need a special day to say it: I love you, and I am so proud to be yours. Nakupenda Cherop. 💗',
   ],
-  signOff: 'Nakupenda Cherop,',
+  signOff: 'Forever yours,',
+
+  // The promise
+  promiseTitle: 'My promise',
+  promise: 'With you beside me, there is nothing in this world I would not try. Name it, Cherop. I am in.',
 
   questionTitle: 'One last question…',
   question: 'Cherop, will you keep being my person?',
   noLabels: ['No', 'Are you sure?', 'Think again 🥺', 'Really?!', 'Last chance 😭', 'You cannot 😏'],
   yesLabel: 'Yes, always 💗',
   yesReply: [
-    'Nakupenda Cherop 😭💗',
+    'I knew it 😭💗',
     'Best decision of my life is you.',
     'Screenshot this, I am keeping you forever.',
   ],
 
   wishesTitle: 'Little love notes',
-  wishesSub: 'Tap the button whenever you need one ⭐',
+  wishesSub: 'Tap the star whenever you need one ⭐',
   wishesButton: '✨ Give me a note ✨',
   wishes: [
-    'Nakupenda Cherop. That is the whole note. 💗',
     'You are my favourite hello and my hardest goodbye.',
     'Drink some water, then remember that I am proud of you.',
     'If today feels heavy, lean on me. I am right here.',
     'You are the reason I smile at my phone like a fool.',
-    'Missing you… right now. Again. 💜',
     'Whatever you are building, I believe in you. Fully.',
     'You are allowed to rest. You are already enough.',
-    'My heart is yours. Take care of it, and I will take care of yours.',
     'I am so lucky it is you.',
+    'Thinking of you right now. Again. 💜',
   ],
 
   heartTitle: 'Press and hold',
   heartSub: 'This is what my heart does around you.',
-  heartFast: 'Yeah… exactly that. Nakupenda Cherop 🥰',
+  heartFast: 'Yeah… exactly that. 🥰',
 }

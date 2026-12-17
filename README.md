@@ -4,7 +4,8 @@ A tiny, installable love app (React + Vite + PWA). Pink and purple, interactive,
 
 ## 1. Make it yours
 Open `src/config.js` and change:
-- `startDate` (your real anniversary, format `YYYY-MM-DD`)
+- the 🎭🃏 masks (`masks`, `maskTrail`) shown above the envelope and after your name
+- your promise message (`promise`)
 - the "Why I love you" cards, the letter, the love notes
 
 Real memories and inside jokes will land far harder than the defaults.
