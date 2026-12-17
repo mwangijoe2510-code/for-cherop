@@ -35,11 +35,22 @@ export default function Bursts() {
       if (e.target.closest && e.target.closest('button, a, input')) return
       add(e.clientX, e.clientY, 5)
     }
+    // sparkle trail for mouse users
+    let last = 0
+    const onMove = (e) => {
+      if (e.pointerType !== 'mouse') return
+      const now = performance.now()
+      if (now - last < 80) return
+      last = now
+      add(e.clientX, e.clientY, 1)
+    }
     window.addEventListener('love-burst', onBurst)
     window.addEventListener('pointerdown', onTap)
+    window.addEventListener('pointermove', onMove)
     return () => {
       window.removeEventListener('love-burst', onBurst)
       window.removeEventListener('pointerdown', onTap)
+      window.removeEventListener('pointermove', onMove)
     }
   }, [])
 

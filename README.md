@@ -9,6 +9,10 @@ Open `src/config.js` and change:
 
 Real memories and inside jokes will land far harder than the defaults.
 
+**Optional extras (both in `src/config.js`):**
+- 📸 Photos: drop pictures into `public/photos/` and list them in `photos` (e.g. `{ src: '/photos/1.jpg', caption: 'Our first date' }`). Empty list = section hidden.
+- 🎵 Song: put an mp3 in `public/music/` and set `music: '/music/our-song.mp3'`. It starts when she taps the envelope.
+
 ## 2. Run it
 ```bash
 npm install

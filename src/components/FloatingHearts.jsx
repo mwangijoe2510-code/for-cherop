@@ -23,6 +23,7 @@ export default function FloatingHearts() {
     let h = 0
     let raf
     let parts = []
+    let shoot = []
 
     const make = (initial) => ({
       x: Math.random() * w,
@@ -49,9 +50,40 @@ export default function FloatingHearts() {
 
     const tick = (t) => {
       ctx.clearRect(0, 0, w, h)
+
+      // shooting stars (make a wish 🌠)
+      if (Math.random() < 0.005) {
+        shoot.push({
+          x: w * 0.3 + Math.random() * w * 0.7,
+          y: Math.random() * h * 0.35,
+          vx: -(6 + Math.random() * 4),
+          vy: 2 + Math.random() * 2,
+          life: 1,
+        })
+      }
+      ctx.shadowBlur = 0
+      ctx.globalAlpha = 1
+      for (const s of shoot) {
+        s.x += s.vx
+        s.y += s.vy
+        s.life -= 0.014
+        const tx = s.x - s.vx * 8
+        const ty = s.y - s.vy * 8
+        const g = ctx.createLinearGradient(s.x, s.y, tx, ty)
+        g.addColorStop(0, `rgba(255,225,245,${Math.max(s.life, 0)})`)
+        g.addColorStop(1, 'rgba(255,225,245,0)')
+        ctx.strokeStyle = g
+        ctx.lineWidth = 2
+        ctx.beginPath()
+        ctx.moveTo(s.x, s.y)
+        ctx.lineTo(tx, ty)
+        ctx.stroke()
+      }
+      shoot = shoot.filter((s) => s.life > 0)
+
       for (const p of parts) {
         p.y -= p.vy
-        const x = p.x + Math.sin(t / 1000 * p.sway + p.ph) * 18
+        const x = p.x + Math.sin((t / 1000) * p.sway + p.ph) * 18
         ctx.globalAlpha = p.a
         ctx.fillStyle = p.c
         ctx.shadowColor = p.c

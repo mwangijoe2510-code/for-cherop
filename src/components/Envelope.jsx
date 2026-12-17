@@ -13,6 +13,7 @@ export default function Envelope({ her, onOpen }) {
     setOpen(true)
     burst(e.clientX, e.clientY, 20)
     navigator.vibrate?.(25)
+    window.dispatchEvent(new Event('love-open'))
     timers.current.push(setTimeout(() => setLeaving(true), 1500))
     timers.current.push(setTimeout(onOpen, 2500))
   }

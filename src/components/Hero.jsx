@@ -17,12 +17,12 @@ function useTypewriter(lines, speed = 55, pause = 800) {
   return { st, done: st.l >= lines.length }
 }
 
-export default function Hero({ lines, name }) {
+export default function Hero({ lines, name, eyebrow }) {
   const { st, done } = useTypewriter(lines)
 
   return (
     <header className="hero">
-      <p className="hero-eyebrow">for my love</p>
+      <p className="hero-eyebrow">{eyebrow}</p>
       <h1 className="script hero-name">{name}</h1>
       <div className="hero-lines" aria-live="polite">
         {lines.map((line, i) => {
